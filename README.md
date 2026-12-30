@@ -17,7 +17,6 @@ We measured invertebrate biomass, secondary production, and gross primary produc
 |---|---|---|
 | `scripts/1_models.R` | Fits all six models. Makes Tables 1 and 2 and the other numbers in the text. | about 5 minutes |
 | `scripts/2_figures.R` | Makes Figures 1–4, S1, and S3. | under 1 minute |
-| `scripts/0_production_from_counts.R` | Optional. Recalculates biomass and production from the raw counts. | under 1 minute |
 
 Model results are already saved in `output/`, so the figures can be made without fitting the models.
 
@@ -50,7 +49,7 @@ Streams are identified by number: 11 (9.7 °C), 18 (10.3 °C), 9 (12.7 °C), and
 
 **`invertebrate_counts.csv`**: number of animals in each Surber sample (0.0225 m²). The columns `0.5` to `70` are body lengths in mm. `CHIROp` (chironomid pupae) was counted but not used for biomass or production.
 
-**`length_mass.csv`**: taxon names, length–mass equations (dry mass in mg = a × length^b), and the growth rule for each taxon. A growth rule is either a growth regression, defined in `0_production_from_counts.R`, or a constant daily rate.
+**`length_mass.csv`**: taxon names, length–mass equations (dry mass in mg = a × length^b), and the growth rule for each taxon. A growth rule is either a growth regression or a constant daily rate.
 
 **`growth_rates.csv`**: measured growth rates used in the growth regressions. `IGR` is the instantaneous growth rate (d⁻¹), `mean_mass` is body mass (mg), and `tempC` is temperature.
 
